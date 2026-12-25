@@ -88,10 +88,10 @@ Additional data such as the metadata about the devices taking measurements and r
         ] ;
     ] ;
     rb:conformsToRdf11 true ;
-    rb:conformsToRdfStarDraft_20211217 true ;
+    rb:conformsToRdf12 true ;
     rb:usesGeneralizedRdfDatasets false ;
     rb:usesGeneralizedTriples false ;
-    rb:usesRdfStar false ;
+    rb:usesTripleTerms false ;
     
     dcat:temporalResolution "PT1M"^^xsd:duration ;
 .
